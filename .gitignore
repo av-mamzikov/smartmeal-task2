@@ -1,0 +1,35 @@
+# Build results
+bin/
+obj/
+[Bb]uild/
+[Ll]og/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+.nuget/
+
+# Rider / ReSharper
+.idea/
+*.DotSettings.user
+
+# Publish output
+publish/
+
+# Logs
+*.log
+Logs/
+SmartMeal.EnvironmentManager.App/bin/
+SmartMeal.EnvironmentManager.App/obj/
+SmartMeal.EnvironmentManager.Infrastructure/bin/
+SmartMeal.EnvironmentManager.Infrastructure/obj/
+SmartMeal.EnvironmentManager.Domain/bin/
+SmartMeal.EnvironmentManager.Domain/obj/
